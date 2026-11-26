@@ -98,7 +98,7 @@ function Navbar() {
                   <button
                     type="button"
                     onClick={() => setShowLogin(true)}
-                    className="bg-yellow-400 hover:bg-yellow-300 text-red-900 font-bold px-5 py-1 rounded-md transition-colors"
+                    className="bg-white hover:bg-gray-200 text-black font-bold px-5 py-1 rounded-md transition-colors"
                   >
                     Login
                   </button>

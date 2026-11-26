@@ -1,26 +1,16 @@
 import { useEffect, useState } from "react";
-
 import { useNavigate } from "react-router-dom";
-
 import { api } from "../lib/api";
 
 function Admin() {
   const navigate = useNavigate();
-
   const [testimonials, setTestimonials] = useState([]);
-
   const [name, setName] = useState("");
-
   const [message, setMessage] = useState("");
-
   const [editingId, setEditingId] = useState(null);
-
   const [loading, setLoading] = useState(true);
-
   const [saving, setSaving] = useState(false);
-
   const [error, setError] = useState("");
-
   const [notice, setNotice] = useState("");
 
   // Verify admin session and load testimonials.
@@ -54,9 +44,7 @@ function Admin() {
 
   const resetForm = () => {
     setName("");
-
     setMessage("");
-
     setEditingId(null);
   };
 
@@ -64,22 +52,17 @@ function Admin() {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
-
     setError("");
-
     setNotice("");
-
     setSaving(true);
 
     const testimonialData = {
       name: name.trim(),
-
       message: message.trim()
     };
 
     try {
       if (editingId) {
-
         await api.updateTestimonial(
           editingId,
           testimonialData
@@ -90,7 +73,6 @@ function Admin() {
         );
 
       } else {
-
         await api.addTestimonial(
           testimonialData
         );
@@ -98,16 +80,12 @@ function Admin() {
         setNotice(
           "Testimonial added successfully."
         );
-
       }
 
       resetForm();
-
       await loadTestimonials();
-
     } catch (error) {
       setError(error.message);
-
     } finally {
       setSaving(false);
     }
@@ -117,13 +95,9 @@ function Admin() {
 
   const handleEdit = (testimonial) => {
     setEditingId(testimonial.id);
-
     setName(testimonial.name);
-
     setMessage(testimonial.message);
-
     setError("");
-
     setNotice("");
 
     window.scrollTo({
@@ -291,7 +265,7 @@ function Admin() {
                   px-4 py-3
                   focus:outline-none
                   focus:ring-2
-                  focus:ring-red-900
+                  focus:ring-lime-900
                 "
                 placeholder="Enter customer name"
               />
@@ -323,7 +297,7 @@ function Admin() {
                   px-4 py-3
                   focus:outline-none
                   focus:ring-2
-                  focus:ring-red-900
+                  focus:ring-lime-900
                   resize-y
                 "
                 placeholder="Enter customer testimonial"

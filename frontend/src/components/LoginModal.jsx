@@ -81,7 +81,7 @@ function LoginModal({ onClose, onLoginSuccess }) {
 
           <h2
             id="login-title"
-            className="text-2xl font-bold text-red-900"
+            className="text-2xl font-bold text-lime-900"
           >
             Admin Login
           </h2>
@@ -122,7 +122,7 @@ function LoginModal({ onClose, onLoginSuccess }) {
                 rounded-md
                 focus:outline-none
                 focus:ring-2
-                focus:ring-red-900
+                focus:ring-lime-900
               "
               placeholder="Enter admin username"
             />
@@ -154,7 +154,7 @@ function LoginModal({ onClose, onLoginSuccess }) {
                 rounded-md
                 focus:outline-none
                 focus:ring-2
-                focus:ring-red-900
+                focus:ring-lime-900
               "
               placeholder="Enter admin password"
             />
@@ -181,8 +181,8 @@ function LoginModal({ onClose, onLoginSuccess }) {
             disabled={loading}
             className="
               w-full
-              bg-red-900
-              hover:bg-red-800
+              bg-lime-900
+              hover:bg-lime-800
               text-white
               font-semibold
               py-3
